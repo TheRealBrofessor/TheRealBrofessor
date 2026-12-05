@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">The Real Brofessor</title>
+  <desc id="desc">Founder of Purkora and independent systems builder</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0c0d12"/>
+      <stop offset="0.58" stop-color="#15101d"/>
+      <stop offset="1" stop-color="#0d1712"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7c3aed"/>
+      <stop offset="1" stop-color="#36d399"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity=".035"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="18" fill="url(#grid)"/>
+  <path d="M0 253H355L405 203H795L845 253H1200" fill="none" stroke="url(#line)" stroke-width="2" opacity=".85"/>
+  <circle cx="405" cy="203" r="5" fill="#8b5cf6"/>
+  <circle cx="795" cy="203" r="5" fill="#36d399"/>
+  <text x="72" y="118" fill="#f4f4f5" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="54" font-weight="700" letter-spacing="1">THE REAL BROFESSOR</text>
+  <text x="75" y="166" fill="#b8b9c2" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="21" letter-spacing="3">FOUNDER · PURKORA</text>
+  <text x="75" y="209" fill="#d4d4d8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="19">Small models. Practical systems. Evidence over hype.</text>
+  <rect x="72" y="236" width="178" height="3" rx="1.5" fill="url(#line)"/>
+</svg>
