@@ -22,7 +22,7 @@ I build systems where **small local models, field software, and communications i
 
 ### [CortexZero](https://github.com/TheRealBrofessor/cortexzero-engine)
 
-A Python reference engine built around a narrow idea: the small model routes; reviewed code and human-written packs control answers, checks, actions, safety, and evidence. The repository includes the engine, benchmark sets, scored results, fine-tuning scripts, and release artifacts.
+**RELEASED** · A Python reference engine built around a narrow idea: the small model routes; reviewed code and human-written packs control answers, checks, actions, safety, and evidence. The repository includes the engine, benchmark sets, scored results, fine-tuning scripts, and release artifacts.
 
 **Current evidence:** best held-out v4 result of **0.897** with a fine-tuned 1B router. The README also documents the failure cases and limits of that result.
 
@@ -32,7 +32,7 @@ A Python reference engine built around a narrow idea: the small model routes; re
 
 ### [Tower Inspection](https://github.com/TheRealBrofessor/tower-inspection)
 
-An offline Flutter application for conducting tower-site inspections in the field: structured status capture, photographs, observations, review, and source-faithful PDF reporting.
+**ACTIVE** · An offline Flutter application for conducting tower-site inspections in the field: structured status capture, photographs, observations, review, and source-faithful PDF reporting.
 
 **Current evidence:** signed Android release, 18 inspection items, local SQLite persistence, offline photo workflow, and report generation. The iOS project exists but still requires Mac/Xcode compilation.
 
@@ -42,7 +42,7 @@ An offline Flutter application for conducting tower-site inspections in the fiel
 
 ### [AIsteno](https://github.com/TheRealBrofessor/AIsteno)
 
-A local memory-compression tool with deliberately separate modes for exact archives, reversible shorthand, and structured fact-preserving summaries.
+**EXPERIMENTAL** · A local memory-compression tool with deliberately separate modes for exact archives, reversible shorthand, and structured fact-preserving summaries.
 
 **Current evidence:** dry-run-first write controls, secret-aware pack mode, reversible archive format, and a dependency-free test path.
 
